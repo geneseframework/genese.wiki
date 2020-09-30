@@ -6,6 +6,7 @@
 ## Affectation class : 
 
 ### Exemple 1 :
+
 ```
 public CountryControlReason(Country country, ControlReasonCode reasonCode, LocalDate date) {
    this.country = country;
@@ -16,19 +17,20 @@ public CountryControlReason(Country country, ControlReasonCode reasonCode, Local
 ```
 
 ### Exemple 2 :
+
 ```
 public LocalDateTime deserialize(JsonParser p, DeserializationContext ctxt) throws IOException {`
-   `String date = p.getText();`
-   `DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyy-MM-dd");`
-   `LocalDateTime formatDateTime = LocalDate.parse(date, formatter).atStartOfDay();`
+   String date = p.getText();
+   DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyy-MM-dd");
+   LocalDateTime formatDateTime = LocalDate.parse(date, formatter).atStartOfDay();
 
-   `return formatDateTime;`
-`}`
-
+   return formatDateTime;
+}
+```
 
 ## ArrayList :
 ```
-List<String> items = new ArrayList<>();`
+List<String> items = new ArrayList<>();
 items.add("A");
 items.add("B");
 items.add("C");
@@ -79,17 +81,18 @@ while(iterator.hasNext()){
 ```
 
 ## HashSet :
-`Set<String> daysOfWeek = new HashSet<>();`
 
-`daysOfWeek.add("Monday");`
-`daysOfWeek.add("Tuesday");`
-`daysOfWeek.add("Wednesday");`
-`daysOfWeek.add("Thursday");`
-`daysOfWeek.add("Friday");`
-`daysOfWeek.add("Saturday");`
-`daysOfWeek.add("Sunday");`
-`daysOfWeek.add("Monday");`
-
+```
+Set<String> daysOfWeek = new HashSet<>();
+daysOfWeek.add("Monday");
+daysOfWeek.add("Tuesday");
+daysOfWeek.add("Wednesday");
+daysOfWeek.add("Thursday");
+daysOfWeek.add("Friday");
+daysOfWeek.add("Saturday");
+daysOfWeek.add("Sunday");
+daysOfWeek.add("Monday");
+```
 ## For & If :
 
 ### MethodInvocation on For & If statement
