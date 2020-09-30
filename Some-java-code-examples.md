@@ -1,7 +1,9 @@
 ## Instantiation class (new)
-`ObjectMapper mapper = new ObjectMapper();`
-`Point originOne = new Point(23, 94);`
 
+```
+ObjectMapper mapper = new ObjectMapper();
+Point originOne = new Point(23, 94);
+```
 
 ## Affectation class : 
 
