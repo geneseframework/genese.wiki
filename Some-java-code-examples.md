@@ -16,7 +16,8 @@ public CountryControlReason(Country country, ControlReasonCode reasonCode, Local
 ```
 
 ### Exemple 2 :
-`public LocalDateTime deserialize(JsonParser p, DeserializationContext ctxt) throws IOException {`
+```
+public LocalDateTime deserialize(JsonParser p, DeserializationContext ctxt) throws IOException {`
    `String date = p.getText();`
    `DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyy-MM-dd");`
    `LocalDateTime formatDateTime = LocalDate.parse(date, formatter).atStartOfDay();`
@@ -26,52 +27,56 @@ public CountryControlReason(Country country, ControlReasonCode reasonCode, Local
 
 
 ## ArrayList :
-`List<String> items = new ArrayList<>();`
-`items.add("A");`
-`items.add("B");`
-`items.add("C");`
-`items.add("D");`
-`items.add("E");`
+```
+List<String> items = new ArrayList<>();`
+items.add("A");
+items.add("B");
+items.add("C");
+items.add("D");
+items.add("E");
 
-`for(String item : items){`
-	`System.out.println(item);`
-`}`
-
+for(String item : items){
+	`System.out.println(item);
+}
+```
 
 ## HashMap :
-`Map<String, Integer> items = new HashMap<>();`
-`items.put("A", 10);`
-`items.put("B", 20);`
-`items.put("C", 30);`
-`items.put("D", 40);`
-`items.put("E", 50);`
-`items.put("F", 60);`
+```
+Map<String, Integer> items = new HashMap<>();
+items.put("A", 10);
+items.put("B", 20);
+items.put("C", 30);
+items.put("D", 40);
+items.put("E", 50);
+items.put("F", 60);
 
-`for (Map.Entry<String, Integer> entry : items.entrySet()) {`
-	`System.out.println("Item : " + entry.getKey() + " Count : " + entry.getValue());`
-`}`
+for (Map.Entry<String, Integer> entry : items.entrySet()) {
+	System.out.println("Item : " + entry.getKey() + " Count : " + entry.getValue());
+}
+```
 
 ## Vector :
-`Vector<Integer> v = new Vector<Integer>(n);`
-`for (int i = 1; i <= n; i++)`
-     `v.add(i);`
-
+```
+Vector<Integer> v = new Vector<Integer>(n);
+for (int i = 1; i <= n; i++)
+     v.add(i);
+```
 ## LinkedList &  Iterator :
-`LinkedList<String> list=new LinkedList<String>();`
-`list.add("Steve");`
-`list.add("Carl");`
-`list.add("Raj");`
+```
+LinkedList<String> list=new LinkedList<String>();
+list.add("Steve");
+list.add("Carl");
+list.add("Raj");
 
-`list.addFirst("Negan");`
+list.addFirst("Negan");
+list.addLast("Rick");
+list.add(2, "Glenn");
 
-`list.addLast("Rick");`
-
-`list.add(2, "Glenn");`
-
-`Iterator<String> iterator=list.iterator();`
-`while(iterator.hasNext()){`
-  `System.out.println(iterator.next());`
-`}`
+Iterator<String> iterator=list.iterator();`
+while(iterator.hasNext()){
+  System.out.println(iterator.next());
+}
+```
 
 ## HashSet :
 `Set<String> daysOfWeek = new HashSet<>();`
