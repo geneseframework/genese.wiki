@@ -112,12 +112,13 @@ public static RegulationLicense fromString(String text) {
 ## Exceptions :
 
 ### Exemples :
-`try {`
-   `writeOnFileSystem(media, stream);`
-`} catch (IOException e) {`
-   `throw new TechnicalError("Couldn't write file " + filename);`
-`}`
-
+```
+try {
+   writeOnFileSystem(media, stream);
+} catch (IOException e) {
+   throw new TechnicalError("Couldn't write file " + filename);
+}
+```
 
 ```
 try {
