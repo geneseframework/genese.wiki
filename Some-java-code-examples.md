@@ -5,7 +5,7 @@ ObjectMapper mapper = new ObjectMapper();
 Point originOne = new Point(23, 94);
 ```
 
-## Affectation class : 
+## Affectation d'un objet : 
 
 ### Exemple 1 :
 
