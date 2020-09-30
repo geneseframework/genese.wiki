@@ -109,18 +109,19 @@ public static RegulationLicense fromString(String text) {
 `}`
 
 
-`try {`
-   `claims = jwtService.parseToken(token);`
-`} catch (JwtException ex) {`
-   `log.info("Invalid token : "+ex.getMessage());`
-   `return null;`
-`}`
+```
+try {
+   claims = jwtService.parseToken(token);
+} catch (JwtException ex) {
+   log.info("Invalid token : "+ex.getMessage());
+   return null;
+}
+```
 
-`try {`
-   `return json.get("token").asText();`
-`} catch (IOException | RestClientException e) {`
-   `throw new TechnicalError("Unable to login to EcLabs", e);`
-`}`
-
-
-System.out.println(n);
+```
+try {
+   return json.get("token").asText();
+} catch (IOException | RestClientException e) {
+   throw new TechnicalError("Unable to login to EcLabs", e);
+}
+```
