@@ -89,15 +89,16 @@ public CountryControlReason(Country country, ControlReasonCode reasonCode, Local
 
 ### MethodInvocation on For & If statement
 
-`public static RegulationLicense fromString(String text) {`
-        `for (RegulationLicense b : RegulationLicense.values()) {`
-            `if (b.getDescription().equalsIgnoreCase(text)) {`
-                `return b;`
-            `}`
-        `}`
-        `return null;`
-    `}`
-
+```
+public static RegulationLicense fromString(String text) {
+        for (RegulationLicense b : RegulationLicense.values()) {
+            if (b.getDescription().equalsIgnoreCase(text)) {
+                return b;
+            }
+        }
+        return null;
+}
+```
 ## Exceptions :
 
 ### Exemples :
