@@ -6,12 +6,12 @@
 ## Affectation class : 
 
 ### Exemple 1 :
-`public CountryControlReason(Country country, ControlReasonCode reasonCode, LocalDate date) {`
-   `this.country = country;`
-   `this.reasonCode = reasonCode;`
-   `this.date = date;`
-   `this.countryId = country.getId();`
-`}`
+```public CountryControlReason(Country country, ControlReasonCode reasonCode, LocalDate date) {
+   this.country = country;
+   this.reasonCode = reasonCode;
+   this.date = date;
+   this.countryId = country.getId();
+}```
 
 ### Exemple 2 :
 `public LocalDateTime deserialize(JsonParser p, DeserializationContext ctxt) throws IOException {`
