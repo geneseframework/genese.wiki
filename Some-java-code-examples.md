@@ -1,4 +1,4 @@
-## instanciation d'un objet
+## Instanciation d'un objet
 
 ```
 ObjectMapper mapper = new ObjectMapper();
