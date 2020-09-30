@@ -87,8 +87,6 @@
 
 ### MethodInvocation on For & If statement
 
-
-
 `public static RegulationLicense fromString(String text) {`
         `for (RegulationLicense b : RegulationLicense.values()) {`
             `if (b.getDescription().equalsIgnoreCase(text)) {`
@@ -98,17 +96,14 @@
         `return null;`
     `}`
 
+## Exceptions :
 
-
-
-Exceptions :
-
-Exemples :
-try {
-   writeOnFileSystem(media, stream);
-} catch (IOException e) {
-   throw new TechnicalError("Couldn't write file " + filename);
-}
+### Exemples :
+`try {`
+   `writeOnFileSystem(media, stream);`
+`} catch (IOException e) {`
+   `throw new TechnicalError("Couldn't write file " + filename);`
+`}`
 
 
 `try {`
