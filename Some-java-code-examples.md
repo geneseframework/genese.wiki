@@ -136,3 +136,8 @@ try {
    throw new TechnicalError("Unable to login to EcLabs", e);
 }
 ```
+
+## Multiple function call
+```
+Authentication auth = SecurityContextHolder.getContext().getAuthentication().getToken();   
+```
