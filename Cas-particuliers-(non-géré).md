@@ -14,7 +14,7 @@ TO DO
 
 # Nouveau problèmes : 
 
-### Problèmes dans la gestion des ifs et des whiles 
+
 **java :**
 
  ```
@@ -28,6 +28,9 @@ while(twice.getNext() !=null &&  // -------------------------------- +5.7 Comple
     twice = twice.getNext().getNext(); // ----------------------------- +2.5 Complexity index (+0.5 atomic, +2 structural)
 
 }
+
+LLNode test = new LLNode(new int[]{ 1, 2, 3, 4, 5,6, 7, 8, 9,10, 11,12,13,14,15,16,17,18,19,20}); // ------- +0.5 Complexity index (+0.5 atomic)
+            			
 ```
 **Typescript :**
 ```
@@ -41,6 +44,8 @@ while(twice.getNext() !=null &&  // -------------------------------- +3.6 Comple
     twice = twice.getNext().getNext(); // ----------------------------- +2.5 Complexity index (+0.5 atomic, +2 structural)
 
 }
+
+const test: LLNode = new LLNode([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]); // ------- +2.5 Complexity index (+2.5 atomic)
 ```
 
 
