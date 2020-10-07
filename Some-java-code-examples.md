@@ -141,3 +141,12 @@ try {
 ```
 Authentication auth = SecurityContextHolder.getContext().getAuthentication().getToken();   
 ```
+## API Stream
+```
+double tailleMoyenneDesHommes = employes
+        .stream()
+        .filter(e -> e.getGenre() == Genre.HOMME)
+        .mapToInt(e -> e.getTaille())
+        .average()
+        .orElse(0);  
+```
