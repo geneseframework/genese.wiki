@@ -142,6 +142,7 @@ try {
 Authentication auth = SecurityContextHolder.getContext().getAuthentication().getToken();   
 ```
 ## API Stream
+### Exemple 1 :
 ```
 double tailleMoyenneDesHommes = employes
         .stream()
