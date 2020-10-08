@@ -45,6 +45,7 @@ Cas 1 :
 if (h == null || h.next == null) {  // ---------------- +5.0 Complexity index (+1.0 atomic, +2 aggregation, +2 structural)
     return h;  // ------------------------------------- +0.2 Complexity index (+0.2 atomic)
 } 
+
 Cas 2 :
 while(twice.getNext() !=null &&  // -------------------------------- +5.7 Complexity index (+0.7 atomic, +2 aggregation, +3 structural)
     twice.getNext().getNext()!=null){ // ------------------------------ +2.5 Complexity index (+0.5 atomic, +2 structural)
@@ -52,6 +53,7 @@ while(twice.getNext() !=null &&  // -------------------------------- +5.7 Comple
     twice = twice.getNext().getNext(); // ----------------------------- +2.5 Complexity index (+0.5 atomic, +2 structural)
 
 }
+
 Cas 3 :
 LLNode test = new LLNode(new int[]{ 1, 2, 3, 4, 5,6, 7, 8, 9,10, 11,12,13,14,15,16,17,18,19,20}); // ------- +0.5 Complexity index (+0.5 atomic)
 
