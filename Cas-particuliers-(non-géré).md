@@ -41,31 +41,37 @@ public interface Itf {
 **Java :**
 
  ```
+Cas 1 : 
 if (h == null || h.next == null) {  // ---------------- +5.0 Complexity index (+1.0 atomic, +2 aggregation, +2 structural)
     return h;  // ------------------------------------- +0.2 Complexity index (+0.2 atomic)
 } 
-
+Cas 2 :
 while(twice.getNext() !=null &&  // -------------------------------- +5.7 Complexity index (+0.7 atomic, +2 aggregation, +3 structural)
     twice.getNext().getNext()!=null){ // ------------------------------ +2.5 Complexity index (+0.5 atomic, +2 structural)
     once = once.getNext(); // ----------------------------------------- +1.4 Complexity index (+0.4 atomic, +1 structural)
     twice = twice.getNext().getNext(); // ----------------------------- +2.5 Complexity index (+0.5 atomic, +2 structural)
 
 }
-
+Cas 3 :
 LLNode test = new LLNode(new int[]{ 1, 2, 3, 4, 5,6, 7, 8, 9,10, 11,12,13,14,15,16,17,18,19,20}); // ------- +0.5 Complexity index (+0.5 atomic)
 
+Cas 4 :
 var desktopProduct = new DesktopProduct(); // ------------------------- +0.5 Complexity index (+0.5 atomic) 
 
+Cas 5 :
 public void setPrice(String price) {} // ------ +0.3 Complexity index (+0.3 atomic)
 
+Cas 6 :
 businessService = lookupService.getBusinessService(serviceType); // ------- +1.5 Complexity index (+0.5 atomic, +1 structural)        			
 ```
 **Typescript :**
 ```
+Cas 1 :
 if (h == null || h.next == null) { // ------- +2.8 Complexity index (+0.8 atomic, +2 structural)    
     return h; // ------------------------------ +0.2 Complexity index (+0.2 atomic)
 }
 
+Cas 2 :
 while(twice.getNext() !=null &&  // -------------------------------- +3.6 Complexity index (+0.6 atomic, +3 structural)
     twice.getNext().getNext()!=null){ // ------------------------------ +2.5 Complexity index (+0.5 atomic, +2 structural)
     once = once.getNext(); // ----------------------------------------- +1.4 Complexity index (+0.4 atomic, +1 structural)
@@ -73,12 +79,16 @@ while(twice.getNext() !=null &&  // -------------------------------- +3.6 Comple
 
 }
 
+Cas 3 :
 const test: LLNode = new LLNode([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]); // ------- +2.5 Complexity index (+2.5 atomic)
 
+Cas 4 :
 let desktopProduct = new DesktopProduct(); // --------------------- +0.4 Complexity index (+0.4 atomic)
 
+Cas 5 :
 public setPrice(price: string): void {} // ------- +0.4 Complexity index (+0.4 atomic)
 
+Cas 6 :
 businessDelegate.setServiceType(ServiceType.JMS); // ------- +1.4 Complexity index (+0.4 atomic, +1 structural)
 
 ```
