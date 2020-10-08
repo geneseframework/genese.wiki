@@ -17,9 +17,21 @@ assert booleanExpression: "Message about the error";
 
 ### Les interfaces
 
- ```
+```
 public interface ImageClient {
   String getImagePath();
+}
+```
+## exemple avec une implémentation par défaut :
+```
+public interface Itf {
+    public void foo();
+    public default void bar() {
+        System.out.println("Itf -> bar() [default]");
+    }
+    public default void baz() {
+        System.out.println("Itf -> baz() [default]");
+    }
 }
 ```
 
