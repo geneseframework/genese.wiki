@@ -12,6 +12,14 @@ static long segsieve(ArrayList<Integer> primes){
 
 TO DO
 
+# Les interfaces
+
+ ```
+public interface ImageClient {
+  String getImagePath();
+}
+```
+
 # Nouveau problèmes : 
 
 
