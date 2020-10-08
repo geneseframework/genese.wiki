@@ -22,7 +22,7 @@ public interface ImageClient {
   String getImagePath();
 }
 ```
-## exemple avec une implémentation par défaut :
+#### exemple avec une implémentation par défaut :
 ```
 public interface Itf {
     public void foo();
