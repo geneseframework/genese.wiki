@@ -57,7 +57,8 @@ LLNode test = new LLNode(new int[]{ 1, 2, 3, 4, 5,6, 7, 8, 9,10, 11,12,13,14,15,
 var desktopProduct = new DesktopProduct(); // ------------------------- +0.5 Complexity index (+0.5 atomic) 
 
 public void setPrice(String price) {} // ------ +0.3 Complexity index (+0.3 atomic)
-                       			
+
+businessService = lookupService.getBusinessService(serviceType); // ------- +1.5 Complexity index (+0.5 atomic, +1 structural)        			
 ```
 **Typescript :**
 ```
@@ -77,6 +78,8 @@ const test: LLNode = new LLNode([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 
 let desktopProduct = new DesktopProduct(); // --------------------- +0.4 Complexity index (+0.4 atomic)
 
 public setPrice(price: string): void {} // ------- +0.4 Complexity index (+0.4 atomic)
+
+businessDelegate.setServiceType(ServiceType.JMS); // ------- +1.4 Complexity index (+0.4 atomic, +1 structural)
 
 ```
 
