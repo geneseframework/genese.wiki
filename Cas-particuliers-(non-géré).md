@@ -11,8 +11,9 @@ static long segsieve(ArrayList<Integer> primes){
 
 
 ### L'assert
-
-TO DO
+```
+assert booleanExpression: "Message about the error";
+```
 
 ### Les interfaces
 
