@@ -1,4 +1,6 @@
-# Le cast
+# Problèmes de cas non gérés : 
+
+### Le cast
 
  ```
 static long segsieve(ArrayList<Integer> primes){
@@ -8,11 +10,11 @@ static long segsieve(ArrayList<Integer> primes){
 ```
 
 
-# L'assert
+### L'assert
 
 TO DO
 
-# Les interfaces
+### Les interfaces
 
  ```
 public interface ImageClient {
@@ -20,7 +22,7 @@ public interface ImageClient {
 }
 ```
 
-# Nouveau problèmes : 
+# Problèmes de complexité : 
 
 
 **java :**
