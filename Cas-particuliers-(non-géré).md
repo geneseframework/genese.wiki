@@ -87,9 +87,13 @@ public DateSerializer() {
     }
 ```
 
+
 ```
 public DateSerializer(Class<LocalDateTime> t) {
         super(t);
     }
 ```
-
+```
+ public DateSerializer(Class<LocalDateTime> t) { // ------ +0.3 Complexity index (+0.3 atomic)
+                    super(t);
+```
