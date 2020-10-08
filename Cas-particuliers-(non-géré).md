@@ -81,7 +81,7 @@ public setPrice(price: string): void {} // ------- +0.4 Complexity index (+0.4 a
 ```
 
 **Java :**
-#### Erreur : calcule complexité + parenthèse fermante 
+#### Erreur : calcule de complexité + parenthèse fermante 
 ```
 public DateSerializer() {
         this(null);
