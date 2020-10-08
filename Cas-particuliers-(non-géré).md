@@ -26,7 +26,7 @@ public interface ImageClient {
 # Problèmes de complexité : 
 
 
-**java :**
+**Java :**
 
  ```
 if (h == null || h.next == null) {  // ---------------- +5.0 Complexity index (+1.0 atomic, +2 aggregation, +2 structural)
