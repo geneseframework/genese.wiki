@@ -80,4 +80,16 @@ public setPrice(price: string): void {} // ------- +0.4 Complexity index (+0.4 a
 
 ```
 
+**Java :**
+```
+public DateSerializer() {
+        this(null);
+    }
+```
+
+```
+public DateSerializer(Class<LocalDateTime> t) {
+        super(t);
+    }
+```
 
