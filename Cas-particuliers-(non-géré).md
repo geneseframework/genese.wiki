@@ -127,6 +127,8 @@ double tailleMoyenneDesHommes = employes // ---------- +0.3 Complexity index (+0
                     .orElse(0); // ------------------------------------- +1.1 Complexity index (+0.1 atomic, +1 structural)
 ```
 ### Call a method :
+On détecte pas les appelles de méthodes sans le '**this**'
+La même chose en TS
 ```
 public void hasAnyRole(IUserIdentity userIdentity, Role... roles) throws FunctionalException { // ------ +0.3 Complexity index (+0.3 atomic)
                     hasSiteAndAnyRole(userIdentity, null, roles); // ---------------------------------------------------- +0.4 Complexity index (+0.4 atomic)
