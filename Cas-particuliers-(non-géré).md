@@ -115,3 +115,14 @@ public DateSerializer(Class<LocalDateTime> t) {
 public DateSerializer(Class<LocalDateTime> t) { // ------ +0.3 Complexity index (+0.3 atomic)
        super(t);
 ```
+
+
+### API Stream :
+```
+double tailleMoyenneDesHommes = employes // ---------- +0.3 Complexity index (+0.3 atomic)
+                    .stream() // --------------------------------------- +1.1 Complexity index (+0.1 atomic, +1 structural)
+                    .filter(e -> e.getGenre() == Genre.HOMME) // ------- +1.1 Complexity index (+0.1 atomic, +1 structural)
+                    .mapToInt(e -> e.getTaille()) // ------------------- +1.1 Complexity index (+0.1 atomic, +1 structural)
+                    .average() // -------------------------------------- +1.1 Complexity index (+0.1 atomic, +1 structural)
+                    .orElse(0); // ------------------------------------- +1.1 Complexity index (+0.1 atomic, +1 structural)
+```
