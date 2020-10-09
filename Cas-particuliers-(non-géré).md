@@ -126,3 +126,19 @@ double tailleMoyenneDesHommes = employes // ---------- +0.3 Complexity index (+0
                     .average() // -------------------------------------- +1.1 Complexity index (+0.1 atomic, +1 structural)
                     .orElse(0); // ------------------------------------- +1.1 Complexity index (+0.1 atomic, +1 structural)
 ```
+### Call a method :
+```
+public void hasAnyRole(IUserIdentity userIdentity, Role... roles) throws FunctionalException { // ------ +0.3 Complexity index (+0.3 atomic)
+                    hasSiteAndAnyRole(userIdentity, null, roles); // ---------------------------------------------------- +0.4 Complexity index (+0.4 atomic)
+                }
+```
+```
+public void hasSiteAndAnyRole(IUserIdentity userIdentity, Long siteId, Role... roles) throws FunctionalException { // ------ +0.5 Complexity index (+0.5 atomic)
+                    boolean noSiteAccess = (siteId == null ? false : !siteId.equals(userIdentity.getSiteId())); // -------------------------- +0.5 Complexity index (+0.5 atomic)
+            
+                    if ( noSiteAccess || Stream.of(roles).noneMatch(userIdentity.getUserRole()::equals) ){ // ------------------------------- +4.8 Complexity index (+0.8 atomic, +4 structural)
+                        throw new ForbiddenException("No access to site or no required role")
+                                .addMessage("common.access.forbidden"); // ------------------------------------------------------------------ +0.2 Complexity index (+0.2 atomic)
+                    }
+                }
+```
