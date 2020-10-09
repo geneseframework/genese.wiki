@@ -133,6 +133,7 @@ public void hasAnyRole(IUserIdentity userIdentity, Role... roles) throws Functio
                     hasSiteAndAnyRole(userIdentity, null, roles); // ---------------------------------------------------- +0.4 Complexity index (+0.4 atomic)
                 }
 ```
+### Throw :
 ```
 public void hasSiteAndAnyRole(IUserIdentity userIdentity, Long siteId, Role... roles) throws FunctionalException { // ------ +0.5 Complexity index (+0.5 atomic)
                     boolean noSiteAccess = (siteId == null ? false : !siteId.equals(userIdentity.getSiteId())); // -------------------------- +0.5 Complexity index (+0.5 atomic)
