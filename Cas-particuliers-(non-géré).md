@@ -134,6 +134,15 @@ public void hasAnyRole(IUserIdentity userIdentity, Role... roles) throws Functio
                 }
 ```
 ```
+@Test public void testWithSimpleExceptionNoIvars() throws Exception { // ------ +0.2 Complexity index (+0.2 atomic)
+                assertThat(backtrace.name) // ------------------------------------------------ +0.3 Complexity index (+0.3 atomic)
+                .isEqualTo( // --------------------------------------------------------------- +1.1 Complexity index (+0.1 atomic, +1 structural)
+                    Thread
+                    .currentThread()
+                    .getName());
+             }
+```
+```
 public ResponseEntity<List<AircraftVersionLightDto>> getAllAircraftVersions(@Nullable @RequestParam(value = "aircraftType", required = false) Long aircraftType) { // ------- +0.5 Complexity index (+0.5 atomic)
                     return ResponseEntity.ok().body(aircraftService.getAllAircraftVersion(List.of(aircraftType))); // ----------------------------------------------------------------------- +2.4 Complexity index (+0.4 atomic, +2 structural)
                 }
