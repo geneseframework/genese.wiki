@@ -134,6 +134,11 @@ public void hasAnyRole(IUserIdentity userIdentity, Role... roles) throws Functio
                 }
 ```
 ```
+public ResponseEntity<List<AircraftVersionLightDto>> getAllAircraftVersions(@Nullable @RequestParam(value = "aircraftType", required = false) Long aircraftType) { // ------- +0.5 Complexity index (+0.5 atomic)
+                    return ResponseEntity.ok().body(aircraftService.getAllAircraftVersion(List.of(aircraftType))); // ----------------------------------------------------------------------- +2.4 Complexity index (+0.4 atomic, +2 structural)
+                }
+```
+```
 public ResponseEntity<List<RoleDto>> getRolesOfUser(Authentication authentication, @PathVariable("userId") Long userId) throws FunctionalException{ // ------- +0.8 Complexity index (+0.8 atomic)
                     return ResponseEntity.ok().body(userService.getRolesOfUser(userId)); // ---------------------------------------------------------------------------------- +2.4 Complexity index (+0.4 atomic, +2 structural)
                 }
