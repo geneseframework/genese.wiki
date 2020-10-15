@@ -132,14 +132,15 @@ On ne détecte pas les appelles de méthodes sans le '**this**' la même chose e
 public void hasAnyRole(IUserIdentity userIdentity, Role... roles) throws FunctionalException { // ------ +0.3 Complexity index (+0.3 atomic)
                     hasSiteAndAnyRole(userIdentity, null, roles); // ---------------------------------------------------- +0.4 Complexity index (+0.4 atomic)
                 }
-Le toList n'est pas pris en compte 
+Le toList n'est pas pris en compte :
+
 ```
 public <T extends Object, U extends Object> ResponseEntity<List<T>> ok(List<U> objects, Function<U, T> objectToDto) { // ------ +1.0 Complexity index (+1.0 atomic)
                                 List<T> dtos = objects.stream().map(objectToDto).collect(Collectors.toList());  // ----------------------------- +3.8 Complexity index (+0.8 atomic, +3 structural)
                                 return ok(dtos);  // ------------------------------------------------------------------------------------------- +0.3 Complexity index (+0.3 atomic)
                             }
 ```
-```
+
 ### Throw :
 ```
 public void hasSiteAndAnyRole(IUserIdentity userIdentity, Long siteId, Role... roles) throws FunctionalException { // ------ +0.5 Complexity index (+0.5 atomic)
