@@ -154,3 +154,19 @@ public void hasSiteAndAnyRole(IUserIdentity userIdentity, Long siteId, Role... r
                     }
                 }
 ```
+
+### Test : 
+```
+@Test
+                public void asSimpleUser_hasOneUserFeature() throws Exception { // ---------------------------------------------------- +0.2 Complexity index (+0.2 atomic)
+                    dataSetInitializer.createUserFeature(FeatureCode.ROUTING, dataset.user_simpleUser, EnumRightLevel.READ); // ------- +1.8 Complexity index (+0.8 atomic, +1 structural)
+            
+                    asUser = dataset.user_simpleUser; // ------------------------------------------------------------------------------ +0.4 Complexity index (+0.4 atomic)
+                    expectedStatus = HttpStatus.OK; // -------------------------------------------------------------------------------- +0.4 Complexity index (+0.4 atomic)
+            
+                    check().andExpect(jsonPath("$.features", hasItem(allOf( // -------------------------------------------------------- +1.2 Complexity index (+0.2 atomic, +1 structural)
+                                hasEntry("code", FeatureCode.ROUTING.name()),
+                                hasEntry("rightLevel", EnumRightLevel.READ.name())
+                            ))));
+                }
+```
