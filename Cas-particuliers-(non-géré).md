@@ -132,6 +132,8 @@ On ne détecte pas les appelles de méthodes sans le '**this**' la même chose e
 public void hasAnyRole(IUserIdentity userIdentity, Role... roles) throws FunctionalException { // ------ +0.3 Complexity index (+0.3 atomic)
                     hasSiteAndAnyRole(userIdentity, null, roles); // ---------------------------------------------------- +0.4 Complexity index (+0.4 atomic)
                 }
+```
+
 Le toList n'est pas pris en compte :
 
 ```
