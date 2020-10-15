@@ -133,6 +133,11 @@ public void hasAnyRole(IUserIdentity userIdentity, Role... roles) throws Functio
                     hasSiteAndAnyRole(userIdentity, null, roles); // ---------------------------------------------------- +0.4 Complexity index (+0.4 atomic)
                 }
 ```
+```
+public ResponseEntity<List<RoleDto>> getRolesOfUser(Authentication authentication, @PathVariable("userId") Long userId) throws FunctionalException{ // ------- +0.8 Complexity index (+0.8 atomic)
+                    return ResponseEntity.ok().body(userService.getRolesOfUser(userId)); // ---------------------------------------------------------------------------------- +2.4 Complexity index (+0.4 atomic, +2 structural)
+                }
+```
 
 Le toList n'est pas pris en compte :
 
