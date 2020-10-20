@@ -29,13 +29,13 @@ test() { // -------------------------- +0.1 Complexity index (+0.1 atomic)
 ## Aggregation
 Java :
 ```
-if(a && b && c) { // --------------------------------- +3.8 Complexity index (+0.8 atomic, +3 structural)
+if(a && b && c) { // --------------- +3.8 Complexity index (+0.8 atomic, +3 structural)
             
                 }
-                if(a && (b || c)) { // ------------------------------- +3.8 Complexity index (+0.8 atomic, +3 structural)
+                if(a && (b || c)) { // ------------- +4.0 Complexity index (+1.0 atomic, +3 structural)
                   
                 }
-                if(a && b || c) { // --------------------------------- +5.8 Complexity index (+0.8 atomic, +2 aggregation, +3 structural)
+                if(a && b || c) { // --------------- +3.8 Complexity index (+0.8 atomic, +3 structural)
                   
                 }
 ```
