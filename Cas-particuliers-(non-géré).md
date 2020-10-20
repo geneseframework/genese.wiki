@@ -5,7 +5,7 @@ public test(int a, int b) { // ------ +0.2 Complexity index (+0.2 atomic)
                 return (a >= b) ? a : b; // ------- +0.6 Complexity index (+0.6 atomic)
 }
 ```
-### En Typescript
+### Typescript
 ```
 test(a: number, b: number) { // ------- +0.3 Complexity index (+0.3 atomic)
                   return (a >= b) ? a : b; // ------- +1.7 Complexity index (+0.7 atomic, +1 structural)
@@ -17,7 +17,7 @@ public test() {
                 return reduce(Math::max); // ------- +0.2 Complexity index (+0.2 atomic)
               }
 ```
-### En Typescript
+### Typescript
 ```
 test() { // -------------------------- +0.1 Complexity index (+0.1 atomic)
                 return reduce(Math::max); // ------- +0.4 Complexity index (+0.4 atomic)
