@@ -1,40 +1,15 @@
 # Problèmes de cas non gérés : 
 
-### Le cast
-
- ```
-static long segsieve(ArrayList<Integer> primes){
-    long p = (long)primes.get(0);
-    return p;
+```
+public test(int a, int b) { // ------ +0.2 Complexity index (+0.2 atomic)
+                return (a >= b) ? a : b; // ------- +0.6 Complexity index (+0.6 atomic)
 }
 ```
-
-
-### L'assert
 ```
-assert booleanExpression: "Message about the error";
+test(a: number, b: number) { // ------- +0.3 Complexity index (+0.3 atomic)
+                  return (a >= b) ? a : b; // ------- +1.7 Complexity index (+0.7 atomic, +1 structural)
+              }
 ```
-
-### Les interfaces
-
-```
-public interface ImageClient {
-  String getImagePath();
-}
-```
-#### exemple 1 : avec une implémentation par défaut :
-```
-public interface Itf {
-    public void foo();
-    public default void bar() {
-        System.out.println("Itf -> bar() [default]");
-    }
-    public default void baz() {
-        System.out.println("Itf -> baz() [default]");
-    }
-}
-```
-
 # Problèmes de complexité : 
 
 
