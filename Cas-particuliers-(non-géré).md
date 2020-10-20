@@ -12,6 +12,7 @@ test(a: number, b: number) { // ------- +0.3 Complexity index (+0.3 atomic)
                   return (a >= b) ? a : b; // ------- +1.7 Complexity index (+0.7 atomic, +1 structural)
               }
 ```
+## Double colon (::)
 ### JAVA
 ```
 public test() {
