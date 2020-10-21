@@ -51,6 +51,9 @@ if(a && b && c) { // --------------------------------- +3.8 Complexity index (+0
                   
                 }
 ```
+```
+const arr = a[b][c];
+```
 # Problèmes de complexité : 
 
 
