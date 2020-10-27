@@ -23,3 +23,14 @@ if (dateType == java.sql.Date.class) {
       return new java.sql.Date(date.getTime());
     }
 ```
+
+
+```
+private static Class<? extends Date> verifyDateType(Class<? extends Date> dateType) {
+    if ( dateType != Date.class && dateType != java.sql.Date.class && dateType != Timestamp.class ) {
+      throw new IllegalArgumentException("Date type must be one of " + Date.class + ", " + Timestamp.class + ", or " + java.sql.Date.class + " but was " + dateType);
+    }
+    return dateType;
+  }
+
+```
