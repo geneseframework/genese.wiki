@@ -17,3 +17,9 @@ public ConstraintViolationSetAssert(Set<? extends ConstraintViolation> actual) {
                   dateFormats.add(PreJava9DateFormatProvider.getUSDateTimeFormat(DateFormat.DEFAULT, DateFormat.DEFAULT)); // ------- +2.8 Complexity index (+0.8 atomic, +2 structural)
                 }
 ```
+
+```
+if (dateType == java.sql.Date.class) {
+      return new java.sql.Date(date.getTime());
+    }
+```
